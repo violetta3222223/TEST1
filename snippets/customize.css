@@ -1,0 +1,142 @@
+
+/* ФОТОГРАФИЯ - красиво по центру */
+.markdown-preview-view img:first-of-type {
+  display: block;
+  height: 200px;     
+  width: auto;           
+  max-width: 100%; 
+  margin: 0 auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Декоративная линия под именем */
+.markdown-preview-view h1:first-of-type::after {
+  content: "";
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 2px;
+}
+
+.markdown-preview-view h2, 
+.markdown-preview-view h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 45px;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--background-modifier-border);
+}
+
+/* ТАБЛИЦЫ - одна сплошная полоса карточек */
+.markdown-preview-view table {
+  border-collapse: collapse;
+  width: 100%;
+  border: none;
+  background: var(--background-secondary);
+  margin-bottom: 30px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Скрываем thead */
+.markdown-preview-view table thead {
+  display: none;
+}
+
+.markdown-preview-view table tbody {
+  display: block;
+  width: 100%;
+  transition: background 0.2s ease;
+}
+
+.markdown-preview-view table tr {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid var(--background-modifier-border);
+  transition: background 0.2s ease;
+}
+
+/* Ячейки таблицы */
+.markdown-preview-view table td {
+  padding: 20px 25px;
+  border: none;
+  display: flex;
+  align-items: center;
+}
+
+/* Первая ячейка - лейбл с иконкой */
+.markdown-preview-view table td:first-child {
+  width: 180px;
+  min-width: 180px;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+  border-right: 2px solid var(--background-modifier-border);
+}
+
+/* Вторая ячейка - значение */
+.markdown-preview-view table td:last-child {
+  flex: 1;
+  font-size: 16px;
+  color: var(--text-normal);
+  font-weight: 500;
+  line-height: 1.6;
+  padding-left: 30px;
+}
+
+/* Стили для strong */
+.markdown-preview-view table strong {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+
+/* Параграфы - секция Details */
+.markdown-preview-view p {
+  line-height: 1.8;
+  color: var(--text-normal);
+  margin-bottom: 18px;
+  padding: 25px 25px;
+  background: var(--background-secondary);
+  border-radius: 12px;
+  border-left: 4px solid #2d3748;
+  font-size: 16px;
+}
+
+/* Горизонтальные разделители */
+.markdown-preview-view hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--background-modifier-border), transparent);
+  margin: 40px 0;
+}
+
+/* Ссылки */
+.markdown-preview-view a.internal-link,
+.markdown-preview-view a.external-link {
+  color: #4a5568;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.markdown-preview-view a.internal-link:hover,
+.markdown-preview-view a.external-link:hover {
+  border-bottom-color: #4a5568;
+  color: #2d3748;
+}
+
